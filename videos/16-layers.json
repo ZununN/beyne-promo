@@ -1,0 +1,7 @@
+{
+  "id": "16-layers",
+  "title": "Layers and keyframes",
+  "description": "Put a second video on top, blend it in and use two keyframes to make it move and grow.",
+  "used": ["Video layers", "Opacity", "Screen blend mode", "Keyframes", "Scale", "Full-screen preview"],
+  "note": ""
+}

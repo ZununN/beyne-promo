@@ -1,0 +1,7 @@
+{
+  "id": "06-subtitles",
+  "title": "Auto subtitles",
+  "description": "Turn speech into karaoke subtitles, fix a word, translate them into Spanish and change their look.",
+  "used": ["Auto subtitles", "Edit subtitle text", "Translation", "Karaoke highlighting", "Subtitle font and size"],
+  "note": "The speech recognition result was prepared in advance."
+}

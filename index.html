@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyne</title>
+<style>
+:root { color-scheme: light dark; --page: #f5f5f7; --card: #fff; --text: #1d1d1f; --gray: #6e6e73; --line: #e3e3e8; }
+@media (prefers-color-scheme: dark) {
+  :root { --page: #000; --card: #1c1c1e; --text: #f5f5f7; --gray: #98989d; --line: #2c2c2e; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--page); color: var(--text); font: 15px/1.45 -apple-system, BlinkMacSystemFont, sans-serif; }
+main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 60px; }
+h1 { font-size: 34px; margin-bottom: 24px; }
+.videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+@media (max-width: 900px) { .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .videos { grid-template-columns: minmax(0, 420px); justify-content: center; } }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+video { display: block; width: 100%; height: auto; background: #000; }
+.text { padding: 16px; }
+h2 { font-size: 19px; margin-bottom: 4px; }
+h3 { font-size: 13px; color: var(--gray); margin: 14px 0 4px; }
+ul { padding-left: 18px; }
+.note { font-size: 12px; color: var(--gray); margin-top: 12px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Beyne</h1>
+<div class="videos">
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/01-first-edit.jpg" src="videos/01-first-edit.mp4"></video>
+<div class="text">
+<h2>Your first edit</h2>
+<p>Import three clips, trim and split them, add music and a title, then watch the result.</p>
+<h3>Used in this video</h3>
+<ul><li>Video import</li><li>Trim</li><li>Split and delete</li><li>Music</li><li>Text titles</li><li>Fonts</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/02-timeline.jpg" src="videos/02-timeline.mp4"></video>
+<div class="text">
+<h2>Cut and arrange</h2>
+<p>Split, delete, reorder and duplicate clips on the timeline, with undo and redo.</p>
+<h3>Used in this video</h3>
+<ul><li>Split</li><li>Undo and redo</li><li>Delete</li><li>Drag to reorder</li><li>Duplicate</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/03-projects.jpg" src="videos/03-projects.mp4"></video>
+<div class="text">
+<h2>Projects</h2>
+<p>Pick a cover from a video frame, rename and duplicate projects, and open one again exactly as you left it.</p>
+<h3>Used in this video</h3>
+<ul><li>Projects</li><li>Cover from a video frame</li><li>Rename</li><li>Duplicate</li><li>Autosave</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/04-text.jpg" src="videos/04-text.mp4"></video>
+<div class="text">
+<h2>Text and titles</h2>
+<p>Add a title, give it a style, a font, an outline and a shadow, then animate it letter by letter and as a wave.</p>
+<h3>Used in this video</h3>
+<ul><li>Text titles</li><li>Style presets</li><li>Fonts</li><li>Outline and shadow</li><li>Drag on preview</li><li>Letter-by-letter animation</li><li>Wave animation</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/05-stickers.jpg" src="videos/05-stickers.mp4"></video>
+<div class="text">
+<h2>Stickers</h2>
+<p>Add an emoji sticker and cut a person out of a photo, then resize, place and animate both.</p>
+<h3>Used in this video</h3>
+<ul><li>Emoji stickers</li><li>Sticker from a photo</li><li>Background cut-out</li><li>Pinch and drag</li><li>Animations</li><li>Sticker timing</li></ul>
+<p class="note">The background cut-out result was prepared in advance.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/06-subtitles.jpg" src="videos/06-subtitles.mp4"></video>
+<div class="text">
+<h2>Auto subtitles</h2>
+<p>Turn speech into karaoke subtitles, fix a word, translate them into Spanish and change their look.</p>
+<h3>Used in this video</h3>
+<ul><li>Auto subtitles</li><li>Edit subtitle text</li><li>Translation</li><li>Karaoke highlighting</li><li>Subtitle font and size</li></ul>
+<p class="note">The speech recognition result was prepared in advance.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/07-text-editing.jpg" src="videos/07-text-editing.mp4"></video>
+<div class="text">
+<h2>Edit video by text</h2>
+<p>Cut a phrase by selecting its words, then remove filler words and pauses.</p>
+<h3>Used in this video</h3>
+<ul><li>Edit video by text</li><li>Auto subtitles</li><li>Filler word removal</li><li>Remove pauses</li><li>Full-screen preview</li></ul>
+<p class="note">The speech recognition result was prepared in advance, and the subtitles were deleted off camera before removing pauses.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/08-music.jpg" src="videos/08-music.mp4"></video>
+<div class="text">
+<h2>Music and sounds</h2>
+<p>Add a music track, set its volume and fades, and place sound effects where you want them.</p>
+<h3>Used in this video</h3>
+<ul><li>Music library</li><li>Track volume</li><li>Fade in and fade out</li><li>Sound effects</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/09-voiceover.jpg" src="videos/09-voiceover.mp4"></video>
+<div class="text">
+<h2>Voiceover</h2>
+<p>Record your voice over the video and make the music quieter while you speak.</p>
+<h3>Used in this video</h3>
+<ul><li>Voiceover recording</li><li>Enhance speech</li><li>Quieter under voice</li><li>Music track</li><li>Full-screen preview</li></ul>
+<p class="note">The voice was prepared in advance and fed to the app instead of a live microphone.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/10-beat.jpg" src="videos/10-beat.mp4"></video>
+<div class="text">
+<h2>Cut to the beat</h2>
+<p>Find the beats in the music and cut your clips to them in one tap.</p>
+<h3>Used in this video</h3>
+<ul><li>Beat detection</li><li>Cut clips to the beat</li><li>Split</li><li>Delete</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/11-clean-sound.jpg" src="videos/11-clean-sound.mp4"></video>
+<div class="text">
+<h2>Clean voice</h2>
+<p>Remove background noise from a clip, or keep the voice only, and hear the difference.</p>
+<h3>Used in this video</h3>
+<ul><li>Noise reduction</li><li>Voice only</li><li>Playback</li><li>Full-screen preview</li></ul>
+<p class="note">The narration and the background noise were added to the sample clip in advance.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/12-filters.jpg" src="videos/12-filters.mp4"></video>
+<div class="text">
+<h2>Filters and effects</h2>
+<p>Try filters from different groups, tune their strength and add effects like VHS and light leaks.</p>
+<h3>Used in this video</h3>
+<ul><li>Filters</li><li>Filter strength</li><li>Video effects</li><li>Effect strength</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/13-color.jpg" src="videos/13-color.mp4"></video>
+<div class="text">
+<h2>Color grading</h2>
+<p>Start with auto color, then fine-tune exposure, temperature, one color, the color wheels and the curve.</p>
+<h3>Used in this video</h3>
+<ul><li>Auto color</li><li>Auto strength</li><li>Exposure and temperature</li><li>HSL</li><li>Color wheels</li><li>Curves</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/14-transitions.jpg" src="videos/14-transitions.mp4"></video>
+<div class="text">
+<h2>Transitions and animation</h2>
+<p>Bring photos to life with motion and an entrance animation, then join clips with dissolve, zoom and glitch transitions.</p>
+<h3>Used in this video</h3>
+<ul><li>Photo motion</li><li>Clip animation</li><li>Transitions</li><li>Transition duration</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/15-speed.jpg" src="videos/15-speed.mp4"></video>
+<div class="text">
+<h2>Speed</h2>
+<p>Split a clip, play one part twice as fast, add a Bullet Time speed curve and make smooth slow motion.</p>
+<h3>Used in this video</h3>
+<ul><li>Split</li><li>Speed</li><li>Speed curve</li><li>Smooth slow motion</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/16-layers.jpg" src="videos/16-layers.mp4"></video>
+<div class="text">
+<h2>Layers and keyframes</h2>
+<p>Put a second video on top, blend it in and use two keyframes to make it move and grow.</p>
+<h3>Used in this video</h3>
+<ul><li>Video layers</li><li>Opacity</li><li>Screen blend mode</li><li>Keyframes</li><li>Scale</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/17-chroma-mask.jpg" src="videos/17-chroma-mask.mp4"></video>
+<div class="text">
+<h2>Green screen and masks</h2>
+<p>Put a green-screen clip over a landscape, remove the green and frame the picture with a heart mask.</p>
+<h3>Used in this video</h3>
+<ul><li>Video layers</li><li>Chroma key</li><li>Keyframes</li><li>Scale</li><li>Shape masks</li><li>Mask feather</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/18-format.jpg" src="videos/18-format.mp4"></video>
+<div class="text">
+<h2>Any format</h2>
+<p>Straighten and crop a clip, turn it into a 9:16 video and give it a color background.</p>
+<h3>Used in this video</h3>
+<ul><li>Flip</li><li>Rotate</li><li>Horizon straightening</li><li>Crop</li><li>9:16 format</li><li>Safe zones</li><li>Color background</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/19-reframe.jpg" src="videos/19-reframe.mp4"></video>
+<div class="text">
+<h2>Smart reframe</h2>
+<p>Turn a landscape clip into a full-screen 9:16 video that keeps the person in the frame.</p>
+<h3>Used in this video</h3>
+<ul><li>9:16 format</li><li>Auto reframe</li><li>Full-screen preview</li></ul>
+<p class="note">The face positions were prepared in advance on a Mac, because the simulator cannot run face detection.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/20-cutout.jpg" src="videos/20-cutout.mp4"></video>
+<div class="text">
+<h2>Remove background</h2>
+<p>Cut a person out of a video, blur the background and then replace it with a photo.</p>
+<h3>Used in this video</h3>
+<ul><li>Tool search</li><li>Remove background</li><li>Background blur</li><li>Replace background with a photo</li><li>Full-screen preview</li></ul>
+<p class="note">The person masks were prepared in advance on a Mac, because the simulator cannot detect people.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/21-body-effects.jpg" src="videos/21-body-effects.mp4"></video>
+<div class="text">
+<h2>Body and face effects</h2>
+<p>Add a glow and then clones to a dancer, and retouch the face in the next clip.</p>
+<h3>Used in this video</h3>
+<ul><li>Person glow</li><li>Clones</li><li>Face retouch</li><li>Effect strength</li><li>Playback preview</li><li>Full-screen preview</li></ul>
+<p class="note">The person masks and face positions were prepared in advance on a Mac, because the simulator cannot detect people.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/22-tracking.jpg" src="videos/22-tracking.mp4"></video>
+<div class="text">
+<h2>Motion tracking</h2>
+<p>Make a title follow a walking person and a mosaic follow her face.</p>
+<h3>Used in this video</h3>
+<ul><li>Text</li><li>Follow body</li><li>Size changes with the object</li><li>Mosaic</li><li>Follow face</li><li>Full-screen preview</li></ul>
+<p class="note">The body and face positions were prepared in advance on a Mac, because the simulator cannot detect people.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/23-remove-object.jpg" src="videos/23-remove-object.mp4"></video>
+<div class="text">
+<h2>Remove an object</h2>
+<p>Paint over two rocks in the sea with a brush and remove them from the whole clip.</p>
+<h3>Used in this video</h3>
+<ul><li>Tool search</li><li>Select object</li><li>Brush selection</li><li>Delete object</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/24-stabilize.jpg" src="videos/24-stabilize.mp4"></video>
+<div class="text">
+<h2>Stabilization</h2>
+<p>Play a shaky clip, stabilize it on Low and then on High, and watch the steady result.</p>
+<h3>Used in this video</h3>
+<ul><li>Playback preview</li><li>All tools</li><li>Stabilize: Low</li><li>Stabilize: High</li><li>Full-screen preview</li></ul>
+<p class="note">Simulated: the shake was added to the clip beforehand and a stand-in motion analysis reports exactly that shake.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/25-templates.jpg" src="videos/25-templates.mp4"></video>
+<div class="text">
+<h2>Templates</h2>
+<p>Watch a template sample, add it to Favorites, fill its four slots with your own videos and choose which part of the first one to use.</p>
+<h3>Used in this video</h3>
+<ul><li>Templates library</li><li>Template sample</li><li>Favorites</li><li>Template slots</li><li>Choose a Part</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/26-camera.jpg" src="videos/26-camera.mp4"></video>
+<div class="text">
+<h2>Camera and teleprompter</h2>
+<p>Write a teleprompter script, turn on the grid and a 3-second countdown, record two parts and open them as a project.</p>
+<h3>Used in this video</h3>
+<ul><li>Camera</li><li>Teleprompter</li><li>Grid</li><li>3-second countdown</li><li>Recording in parts</li><li>Full-screen preview</li></ul>
+<p class="note">Simulated: the camera picture is a pre-recorded video, because the simulator has no camera.</p>
+</div>
+</article>
+<article>
+<video controls preload="none" playsinline width="1206" height="2622" poster="videos/posters/27-export.jpg" src="videos/27-export.mp4"></video>
+<div class="text">
+<h2>Export</h2>
+<p>Try the export presets, save a frame to Photos, then export in 4K at 60 fps without the watermark.</p>
+<h3>Used in this video</h3>
+<ul><li>Export presets</li><li>Save frame</li><li>Custom export: 4K, 60 fps</li><li>Watermark off</li><li>Saved to Photos screen</li><li>Full-screen preview</li></ul>
+</div>
+</article>
+</div>
+</main>
+</body>
+</html>

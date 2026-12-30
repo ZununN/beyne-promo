@@ -1,0 +1,7 @@
+{
+  "id": "24-stabilize",
+  "title": "Stabilization",
+  "description": "Play a shaky clip, stabilize it on Low and then on High, and watch the steady result.",
+  "used": ["Playback preview", "All tools", "Stabilize: Low", "Stabilize: High", "Full-screen preview"],
+  "note": "Simulated: the shake was added to the clip beforehand and a stand-in motion analysis reports exactly that shake."
+}

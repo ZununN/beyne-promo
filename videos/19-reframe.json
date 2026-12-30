@@ -1,0 +1,7 @@
+{
+  "id": "19-reframe",
+  "title": "Smart reframe",
+  "description": "Turn a landscape clip into a full-screen 9:16 video that keeps the person in the frame.",
+  "used": ["9:16 format", "Auto reframe", "Full-screen preview"],
+  "note": "The face positions were prepared in advance on a Mac, because the simulator cannot run face detection."
+}

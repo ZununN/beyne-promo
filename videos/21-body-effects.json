@@ -1,0 +1,7 @@
+{
+  "id": "21-body-effects",
+  "title": "Body and face effects",
+  "description": "Add a glow and then clones to a dancer, and retouch the face in the next clip.",
+  "used": ["Person glow", "Clones", "Face retouch", "Effect strength", "Playback preview", "Full-screen preview"],
+  "note": "The person masks and face positions were prepared in advance on a Mac, because the simulator cannot detect people."
+}

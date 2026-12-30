@@ -1,0 +1,7 @@
+{
+  "id": "01-first-edit",
+  "title": "Your first edit",
+  "description": "Import three clips, trim and split them, add music and a title, then watch the result.",
+  "used": ["Video import", "Trim", "Split and delete", "Music", "Text titles", "Fonts", "Full-screen preview"],
+  "note": ""
+}

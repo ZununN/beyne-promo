@@ -1,0 +1,7 @@
+{
+  "id": "18-format",
+  "title": "Any format",
+  "description": "Straighten and crop a clip, turn it into a 9:16 video and give it a color background.",
+  "used": ["Flip", "Rotate", "Horizon straightening", "Crop", "9:16 format", "Safe zones", "Color background"],
+  "note": ""
+}

@@ -1,0 +1,7 @@
+{
+  "id": "02-timeline",
+  "title": "Cut and arrange",
+  "description": "Split, delete, reorder and duplicate clips on the timeline, with undo and redo.",
+  "used": ["Split", "Undo and redo", "Delete", "Drag to reorder", "Duplicate", "Full-screen preview"],
+  "note": ""
+}

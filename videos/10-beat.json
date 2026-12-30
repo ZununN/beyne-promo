@@ -1,0 +1,7 @@
+{
+  "id": "10-beat",
+  "title": "Cut to the beat",
+  "description": "Find the beats in the music and cut your clips to them in one tap.",
+  "used": ["Beat detection", "Cut clips to the beat", "Split", "Delete", "Full-screen preview"],
+  "note": ""
+}

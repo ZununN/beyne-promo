@@ -1,0 +1,7 @@
+{
+  "id": "09-voiceover",
+  "title": "Voiceover",
+  "description": "Record your voice over the video and make the music quieter while you speak.",
+  "used": ["Voiceover recording", "Enhance speech", "Quieter under voice", "Music track", "Full-screen preview"],
+  "note": "The voice was prepared in advance and fed to the app instead of a live microphone."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "23-remove-object",
+  "title": "Remove an object",
+  "description": "Paint over two rocks in the sea with a brush and remove them from the whole clip.",
+  "used": ["Tool search", "Select object", "Brush selection", "Delete object", "Full-screen preview"],
+  "note": ""
+}

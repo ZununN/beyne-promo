@@ -1,0 +1,7 @@
+{
+  "id": "11-clean-sound",
+  "title": "Clean voice",
+  "description": "Remove background noise from a clip, or keep the voice only, and hear the difference.",
+  "used": ["Noise reduction", "Voice only", "Playback", "Full-screen preview"],
+  "note": "The narration and the background noise were added to the sample clip in advance."
+}

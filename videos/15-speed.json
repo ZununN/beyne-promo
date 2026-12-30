@@ -1,0 +1,7 @@
+{
+  "id": "15-speed",
+  "title": "Speed",
+  "description": "Split a clip, play one part twice as fast, add a Bullet Time speed curve and make smooth slow motion.",
+  "used": ["Split", "Speed", "Speed curve", "Smooth slow motion", "Full-screen preview"],
+  "note": ""
+}

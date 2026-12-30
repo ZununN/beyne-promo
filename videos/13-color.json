@@ -1,0 +1,7 @@
+{
+  "id": "13-color",
+  "title": "Color grading",
+  "description": "Start with auto color, then fine-tune exposure, temperature, one color, the color wheels and the curve.",
+  "used": ["Auto color", "Auto strength", "Exposure and temperature", "HSL", "Color wheels", "Curves", "Full-screen preview"],
+  "note": ""
+}

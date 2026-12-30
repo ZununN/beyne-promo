@@ -1,0 +1,7 @@
+{
+  "id": "17-chroma-mask",
+  "title": "Green screen and masks",
+  "description": "Put a green-screen clip over a landscape, remove the green and frame the picture with a heart mask.",
+  "used": ["Video layers", "Chroma key", "Keyframes", "Scale", "Shape masks", "Mask feather", "Full-screen preview"],
+  "note": ""
+}

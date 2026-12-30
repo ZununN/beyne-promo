@@ -1,0 +1,7 @@
+{
+  "id": "20-cutout",
+  "title": "Remove background",
+  "description": "Cut a person out of a video, blur the background and then replace it with a photo.",
+  "used": ["Tool search", "Remove background", "Background blur", "Replace background with a photo", "Full-screen preview"],
+  "note": "The person masks were prepared in advance on a Mac, because the simulator cannot detect people."
+}

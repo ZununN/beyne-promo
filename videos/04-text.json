@@ -1,0 +1,7 @@
+{
+  "id": "04-text",
+  "title": "Text and titles",
+  "description": "Add a title, give it a style, a font, an outline and a shadow, then animate it letter by letter and as a wave.",
+  "used": ["Text titles", "Style presets", "Fonts", "Outline and shadow", "Drag on preview", "Letter-by-letter animation", "Wave animation"],
+  "note": ""
+}

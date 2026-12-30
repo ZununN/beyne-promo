@@ -1,0 +1,7 @@
+{
+  "id": "03-projects",
+  "title": "Projects",
+  "description": "Pick a cover from a video frame, rename and duplicate projects, and open one again exactly as you left it.",
+  "used": ["Projects", "Cover from a video frame", "Rename", "Duplicate", "Autosave", "Full-screen preview"],
+  "note": ""
+}

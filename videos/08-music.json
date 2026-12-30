@@ -1,0 +1,7 @@
+{
+  "id": "08-music",
+  "title": "Music and sounds",
+  "description": "Add a music track, set its volume and fades, and place sound effects where you want them.",
+  "used": ["Music library", "Track volume", "Fade in and fade out", "Sound effects", "Full-screen preview"],
+  "note": ""
+}

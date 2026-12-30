@@ -1,0 +1,7 @@
+{
+  "id": "22-tracking",
+  "title": "Motion tracking",
+  "description": "Make a title follow a walking person and a mosaic follow her face.",
+  "used": ["Text", "Follow body", "Size changes with the object", "Mosaic", "Follow face", "Full-screen preview"],
+  "note": "The body and face positions were prepared in advance on a Mac, because the simulator cannot detect people."
+}

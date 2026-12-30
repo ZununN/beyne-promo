@@ -1,0 +1,14 @@
+{
+  "id": "26-camera",
+  "title": "Camera and teleprompter",
+  "description": "Write a teleprompter script, turn on the grid and a 3-second countdown, record two parts and open them as a project.",
+  "used": [
+    "Camera",
+    "Teleprompter",
+    "Grid",
+    "3-second countdown",
+    "Recording in parts",
+    "Full-screen preview"
+  ],
+  "note": "Simulated: the camera picture is a pre-recorded video, because the simulator has no camera."
+}

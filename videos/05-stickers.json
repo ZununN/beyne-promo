@@ -1,0 +1,7 @@
+{
+  "id": "05-stickers",
+  "title": "Stickers",
+  "description": "Add an emoji sticker and cut a person out of a photo, then resize, place and animate both.",
+  "used": ["Emoji stickers", "Sticker from a photo", "Background cut-out", "Pinch and drag", "Animations", "Sticker timing"],
+  "note": "The background cut-out result was prepared in advance."
+}

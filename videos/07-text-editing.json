@@ -1,0 +1,7 @@
+{
+  "id": "07-text-editing",
+  "title": "Edit video by text",
+  "description": "Cut a phrase by selecting its words, then remove filler words and pauses.",
+  "used": ["Edit video by text", "Auto subtitles", "Filler word removal", "Remove pauses", "Full-screen preview"],
+  "note": "The speech recognition result was prepared in advance, and the subtitles were deleted off camera before removing pauses."
+}
